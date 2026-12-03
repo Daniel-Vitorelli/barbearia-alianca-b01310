@@ -1,2 +1,3 @@
-# barbearia-alianca-b01310
-Barbearia em Vila Nova Sorocaba, Sorocaba - site oficial
+# Barbearia Aliança
+
+Site gerado com dados publicos do Google Maps. Layout: Barbearia.
